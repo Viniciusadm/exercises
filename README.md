@@ -17,7 +17,7 @@ Other clients of the same backend: [`calendar`](https://github.com/Viniciusadm/c
 
 ## Building
 
-The backend address is read at build time from `env.properties`, which is not versioned. Copy the example and set `BASE_URL`; without it the build points to `http://10.0.2.2:8001/`, the host machine seen from the emulator:
+The backend address is read at build time from `env.properties`, which is not versioned. Copy the example and set `BASE_URL`; without it the build fails:
 
 ```bash
 cp env.properties.example env.properties
